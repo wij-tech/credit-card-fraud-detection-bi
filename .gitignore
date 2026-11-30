@@ -1,0 +1,14 @@
+
+# Local datasets and large files
+local-data/
+*.csv
+*.pbix
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.venv/
